@@ -1,0 +1,6 @@
+Esta carpeta queda vacía a propósito. Acá va la carpeta completa que
+genera PyInstaller en tu máquina Windows (ver COMPILAR_DESKTOP.md):
+
+qarg-generator-cli/dist/qarg-generator/  →  resources/qarg-generator/
+
+(el ejecutable .exe + la carpeta _internal/ con sus dependencias)
